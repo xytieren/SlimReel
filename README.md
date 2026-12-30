@@ -32,10 +32,10 @@
 
 | 平台与版本 | 文件名示例 | 说明 |
 | --- | --- | --- |
-| **飞牛 fnOS（x86 / 64 位）** | `slimreel-0.9.15-x86.fpk` | 官方开发者证书正式签名包，可在飞牛应用中心「手动安装」直接安装/升级 |
-| **飞牛 fnOS（ARM64）** | `slimreel-0.9.15-arm.fpk` | 官方开发者证书正式签名包，支持瑞芯微 RK3588 等 ARM 硬件加速 |
-| **Windows 桌面安装版（64 位）** | `SlimReel-0.9.15-win-x64-setup-unsigned.exe` | 开箱即用，已内置完整版 FFmpeg 9.1 与独立运行引擎，零环境依赖 |
-| **Windows 绿色免安装便携版** | `SlimReel-0.9.15-win-x64-portable-unsigned.zip` | 解压后双击 `SlimReel.exe` 直接运行，支持最小化到右下角系统托盘后台压制 |
+| **飞牛 fnOS（x86 / 64 位）** | `slimreel-0.9.16-x86.fpk` | 官方开发者证书正式签名包，可在飞牛应用中心「手动安装」直接安装/升级 |
+| **飞牛 fnOS（ARM64）** | `slimreel-0.9.16-arm.fpk` | 官方开发者证书正式签名包，支持瑞芯微 RK3588 等 ARM 硬件加速 |
+| **Windows 桌面安装版（64 位）** | `SlimReel-0.9.16-win-x64-setup-unsigned.exe` | 开箱即用，已内置完整版 FFmpeg 9.1 与独立运行引擎，零环境依赖 |
+| **Windows 绿色免安装便携版** | `SlimReel-0.9.16-win-x64-portable-unsigned.zip` | 解压后双击 `SlimReel.exe` 直接运行，支持最小化到右下角系统托盘后台压制 |
 
 > [!TIP]
 > **Windows 首次运行提示说明**：由于个人开源/独立发布包暂未购买昂贵的商业 EV 代码签名证书，Windows Defender SmartScreen 首次打开时可能会弹出「Windows 已保护你的电脑」提示。点击 **「更多信息」 → 「仍要运行」** 即可正常安装或启动；每次发布均附带完整 SHA-256 校验值可供核对。
