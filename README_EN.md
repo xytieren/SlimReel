@@ -21,7 +21,8 @@ Shrink tens of GBs of Blu-ray discs (direct ISO / BDMV without extraction), 4K H
 - **Direct Blu-ray ISO / BDMV Support**: Reads playlists, audio tracks, PGS subtitles, and chapters directly in milliseconds while filtering decoy menu playlists.
 - **Full Track Manager & Read-Only Subtitle Preview**: Supports internal & external SRT / ASS / VTT / PGS / VobSub / MKS; preview real rendered subtitles on matching video frames without altering track selections or burn-in settings.
 - **Smart Dual Container & Hardware Acceleration**: Auto-outputs MKV for movies/Blu-rays and universal MP4 (`hvc1`) for camera/phone clips; supports **10-bit CPU fine encoding** plus **NVIDIA NVENC / Intel QSV / AMD VAAPI / Rockchip RKMPP**.
-- **Read-Only Originals**: Original videos are never modified or deleted; supports visual clip trimming, 1:1 loupe comparison, resumable tasks, and system-tray background encoding on Desktop.
+- **Lightweight 3-Layer A/V & Subtitle Sync Shield**: Instant per-chunk duration checks with single-chunk auto-healing, pre-mux ledger checks, and a mandatory 4-point post-mux sync gate (video duration, A/V start/end drift, seam monotonicity, and soft-subtitle timeline) adding only ~1–2s with 0% GPU overhead.
+- **Read-Only Originals & Smart Preference Memory**: Original videos are never modified or deleted; remembers your output directory, last source folder, encoding presets, hardsub style, and player volume/speed; supports visual clip trimming, 1:1 loupe comparison, resumable tasks, and system-tray background encoding on Desktop.
 
 ---
 
@@ -31,10 +32,10 @@ Visit [**GitHub Releases**](https://github.com/xytieren/SlimReel/releases/latest
 
 | Platform | Package | Notes |
 | --- | --- | --- |
-| **fnOS NAS (x86_64)** | `slimreel-0.9.14-x86.fpk` | Officially signed `.fpk` package for fnOS App Center manual install |
-| **fnOS NAS (ARM64)** | `slimreel-0.9.14-arm.fpk` | Officially signed `.fpk` package with Rockchip RKMPP hardware acceleration |
-| **Windows Desktop Installer (x64)** | `SlimReel-0.9.14-win-x64-setup-unsigned.exe` | All-in-one installer bundling FFmpeg 9.1 & standalone engine (10 UI languages) |
-| **Windows Portable ZIP (x64)** | `SlimReel-0.9.14-win-x64-portable-unsigned.zip` | Extract and run `SlimReel.exe` directly; supports minimize-to-tray background encoding |
+| **fnOS NAS (x86_64)** | `slimreel-0.9.15-x86.fpk` | Officially signed `.fpk` package for fnOS App Center manual install |
+| **fnOS NAS (ARM64)** | `slimreel-0.9.15-arm.fpk` | Officially signed `.fpk` package with Rockchip RKMPP hardware acceleration |
+| **Windows Desktop Installer (x64)** | `SlimReel-0.9.15-win-x64-setup-unsigned.exe` | All-in-one installer bundling FFmpeg 9.1 & standalone engine (10 UI languages) |
+| **Windows Portable ZIP (x64)** | `SlimReel-0.9.15-win-x64-portable-unsigned.zip` | Extract and run `SlimReel.exe` directly; supports minimize-to-tray background encoding |
 
 > [!TIP]
 > **Windows SmartScreen Notice**: Because independent unsigned builds do not carry a commercial EV code-signing certificate, Windows SmartScreen may show a prompt on first launch. Click **More info → Run anyway** to proceed, and verify file integrity using the SHA-256 checksums published on the Releases page.
