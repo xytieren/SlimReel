@@ -7,7 +7,7 @@
 **Studio-grade automated video compression crafted for [FygoOS](https://fygonas.com/) & [fnOS](https://www.fnnas.com/)**  
 Shrink tens of GBs of Blu-ray discs (direct ISO / BDMV without extraction), 4K HDR movies, broadcast recordings, and camera footage down to **1/4 – 1/15** of original size with **visually lossless quality**.
 
-[**📥 Download Latest Release v0.9.25**](https://github.com/xytieren/SlimReel/releases/latest) · [**🇨🇳 中文说明**](README.md) · [**🌐 Explore FygoOS**](https://fygonas.com/)
+[**📥 Download Latest Release v0.9.26**](https://github.com/xytieren/SlimReel/releases/latest) · [**🇨🇳 中文说明**](README.md) · [**🌐 Explore FygoOS**](https://fygonas.com/)
 
 </div>
 
@@ -17,6 +17,7 @@ Shrink tens of GBs of Blu-ray discs (direct ISO / BDMV without extraction), 4K H
 
 - **Per-Scene Splitting & Dynamic Bitrate Allocation**: Splits along keyframes and evaluates scene complexity individually — allocating extra budget to action, rain, foliage, and dark scenes while compressing static shots and credits efficiently.
 - **Multi-Point Calibration & Adaptive Quality Loop**: Uses perceptual quality metrics (VMAF / XPSNR + SSIM) to lock the smallest optimal CRF automatically, adapts on the fly during encoding, and automatically re-encodes any complex scene that dips below your quality floor.
+- **Fast Multi-Core 4K CPU Encoding & Low-RAM Airbag**: Post-crop pixel-aware RAM budgeting safely unlocks parallel 4K encoding even on 16GB hosts, uncaps single-worker threads when RAM-bound, and automatically activates a tight-RAM safety mode (~3GB single-worker 4K peak) when free memory is low.
 - **10-Bit Psychovisual Tuning & Color Protection**: Automatic 35mm film grain protection; preserves HDR10, HLG, Dolby Vision, and native chapters; remaps streaming Dolby Vision Profile 5 to true 10-bit HDR10 (no purple/green tint) with optional one-click SDR tone-mapping.
 - **Direct Blu-ray ISO / BDMV Support**: Reads playlists, audio tracks, PGS subtitles, and chapters directly in milliseconds without extraction while filtering decoy menu playlists.
 - **Fine-Grained Track Manager & Read-Only Subtitle Preview**: Supports internal & external SRT / ASS / VTT / PGS / VobSub / MKS with customizable subtitle preference rules; preview real rendered subtitles overlaid directly on matching video frames without altering track selections or burn-in settings.
@@ -73,10 +74,10 @@ Visit [**GitHub Releases**](https://github.com/xytieren/SlimReel/releases/latest
 
 | Platform | Package | Notes |
 | --- | --- | --- |
-| **fnOS NAS (x86_64)** | `slimreel-0.9.25-x86.fpk` | Officially signed `.fpk` package for fnOS App Center manual install |
-| **fnOS NAS (ARM64)** | `slimreel-0.9.25-arm.fpk` | Officially signed `.fpk` package with Rockchip RKMPP hardware acceleration |
-| **Windows Desktop Installer (x64)** | `SlimReel-0.9.25-win-x64-setup-unsigned.exe` | All-in-one installer bundling FFmpeg 9.1 & standalone engine (10 UI languages) |
-| **Windows Portable ZIP (x64)** | `SlimReel-0.9.25-win-x64-portable-unsigned.zip` | Extract and run `SlimReel.exe` directly; supports minimize-to-tray background encoding |
+| **fnOS NAS (x86_64)** | `slimreel-0.9.26-x86.fpk` | Officially signed `.fpk` package for fnOS App Center manual install |
+| **fnOS NAS (ARM64)** | `slimreel-0.9.26-arm.fpk` | Officially signed `.fpk` package with Rockchip RKMPP hardware acceleration |
+| **Windows Desktop Installer (x64)** | `SlimReel-0.9.26-win-x64-setup-unsigned.exe` | All-in-one installer bundling FFmpeg 9.1 & standalone engine (10 UI languages) |
+| **Windows Portable ZIP (x64)** | `SlimReel-0.9.26-win-x64-portable-unsigned.zip` | Extract and run `SlimReel.exe` directly; supports minimize-to-tray background encoding |
 
 > [!TIP]
 > **Windows SmartScreen Notice**: Because independent unsigned builds do not carry a commercial EV code-signing certificate, Windows SmartScreen may show a prompt on first launch. Click **More info → Run anyway** to proceed, and verify file integrity using `SHA256SUMS.txt` on the Releases page.
